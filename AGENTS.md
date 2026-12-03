@@ -464,4 +464,4 @@ reduction order of the sharded matmuls and therefore the logprobs, so two number
 comparable only at the same TP. Every result row records `tp` (`None` for single-device HF
 evaluation); never put rows of different TP in one table, and evaluate a baseline and its
 edited model at the same TP. The software stack is part of the configuration too: reproduce
-under `constraints.txt`
+under `constraints.txt`.

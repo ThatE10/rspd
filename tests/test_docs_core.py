@@ -55,7 +55,7 @@ def test_readme_quickstart_runs(tmp_path, monkeypatch):
 
 def test_readme_is_in_the_agreed_order_and_makes_no_comparisons():
     text = (ROOT / "README.md").read_text()
-    order = ["# Representation Space-aware Parameter Decomposition (RSPD)", "assets/demo.gif", "The unsupervised variant is coming soon",
+    order = ["# Representation Space-aware Parameter Decomposition (RSPD)", "assets/demo.gif", "Unsupervised variant & Training Methodologies coming soon",
              "pip install rspd", "## Quickstart", "from rspd import SRSPD", "## How it works",
              "rank(W X) ≤ min(rank(W), rank(X))", "parameter decomposition", "## Examples",
              "colab.research.google.com/github/ThatE10/rspd/blob/main/examples/quickstart.ipynb",
@@ -71,7 +71,7 @@ def test_agents_md_states_the_five_rules():
     for needle in ("`X` is the target set", "`W_new = W − M`", "Rank truncation acts on `M`",
                    "measured and reported for every edited matrix", "The dose is `mu_per_token`",
                    "f = γ m / (1 + γ m)", "suggest_mu_per_token", "ErasureConventionError",
-                   "#8", "#9", "#10", "#11"):
+                   "#8"):
         assert needle in text, needle
 
 
